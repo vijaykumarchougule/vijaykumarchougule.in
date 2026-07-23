@@ -1,0 +1,15 @@
+export const siteConfig = {
+  name: "Vijaykumar Chougule",
+  shortName: "Vijaykumar",
+  domain: "vijaykumarchougule.in",
+  role: "Senior Software Engineer",
+  headline: "Website • Backend • Hosting • App Development",
+  email: "vijaykumarchougule07@gmail.com",
+  phone: "+919370501317",
+  whatsappNumber: "919370501317",
+  location: "India",
+  resumePath: "/resume.pdf",
+  githubUrl: "https://github.com/",
+  linkedinUrl: "https://linkedin.com/",
+  backendContactApi: "/api/contact.php",
+};
